@@ -5,9 +5,16 @@
     <link>https://harrison314.github.io/</link>
     <description>Blog jedného skeptického programátora.</description>
     <copyright>(c) 2013</copyright>
-    <pubDate>Sun, 11 Oct 2026 15:19:47 GMT</pubDate>
-    <lastBuildDate>Sun, 11 Oct 2026 15:19:47 GMT</lastBuildDate>
+    <pubDate>Sun, 29 Nov 2026 08:06:11 GMT</pubDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:06:11 GMT</lastBuildDate>
     <language>sk-SK</language>
+    <item>
+      <title>Inštalácia Edit</title>
+      <link>https://harrison314.github.io/MsEditInstall.html</link>
+      <description>Krátky návod, ako nainštalovať MS Edit na Linux.</description>
+      <guid isPermaLink="false">https://harrison314.github.io/MsEditInstall.html</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Pravdepodobne najlacnejší počítač, na ktorom beží .NET 10</title>
       <link>https://harrison314.github.io/Luckfox.html</link>
